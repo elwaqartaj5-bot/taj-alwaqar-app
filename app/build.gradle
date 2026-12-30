@@ -1,0 +1,29 @@
+plugins { id 'com.android.application' }
+
+android {
+  namespace 'com.tajalwaqar.academy'
+  compileSdk 34
+
+  defaultConfig {
+    applicationId "com.tajalwaqar.academy"
+    minSdk 23
+    targetSdk 34
+    versionCode 1
+    versionName "1.0.0"
+  }
+
+  buildTypes {
+    debug {
+      // APK موقّع بمفتاح debug الافتراضي — يتثبت على الموبايل مباشرة
+      applicationIdSuffix ""
+    }
+    release {
+      minifyEnabled false
+    }
+  }
+
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+}
